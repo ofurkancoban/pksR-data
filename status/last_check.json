@@ -1,18 +1,18 @@
 {
-  "checked_at": "2026-11-01T13:01:33Z",
-  "run": "41303592298",
+  "checked_at": "2026-12-02T00:40:21Z",
+  "run": "46773516448",
   "outcome": "success",
   "raw_files": {
-    "downloaded": 59,
-    "mirrored": 2
+    "downloaded": 61
   },
-  "discovery_findings": false,
-  "landing_pages_not_checked": 0,
+  "discovery_findings": true,
+  "landing_pages_not_checked": 3,
   "release": {
     "mode": "publish",
-    "data_version": "2026.1",
-    "pipeline_commit": "81a6e8f2972f01afdbe146364d90b28687a78352",
-    "tag": "v2026.1",
-    "published": true
+    "data_version": "2026.3",
+    "pipeline_commit": "51f3dcf7e3e5ace0cbc9d7f0a98fa41813a8fbb0",
+    "tag": null,
+    "published": false,
+    "reason": "data identical to the latest published release"
   }
 }
